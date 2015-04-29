@@ -1,0 +1,5 @@
+Mira metadata scheme: http://dados.educacaoaberta.org/mira_metadata.html
+
+According to what is written on the [Mira about page](http://mira.org.br/sobre-o-projeto/?lang=en), this is the very same scheme used by POERUP and eMUndus:
+
+> ... we created categories and a vocabulary in order to start a collaborative project to define the metadata scheme for our project. We acted in partnership with the eMundus (http://wikieducator.org/Emundus) and POERUP (http://poerup.org) projects, which are also aiming to map their initiatives. The final scheme is made up of 11 core, and 14 extended categories and a controlled vocabulary. We aligned each of the field with Dublin Core in order to guarantee further interoperability. We used standards such as ISCED in order to categorize schooling levels, as well as IMS LODE categories in thinking about the expansion of the project.
