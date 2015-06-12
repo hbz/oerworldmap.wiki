@@ -2,8 +2,8 @@ During our work on the OER worldmap and data mode we regularly encounter propert
 
 # Properties
 
-## Properties for `Thing`
+## Properties for Thing
 
-`abbreviation` (Text): An abbreviated name for the thing. For example, FIFA.
+abbreviation (Text): An abbreviated name for the thing. For example, FIFA.
 
 # Classes
