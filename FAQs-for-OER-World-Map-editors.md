@@ -1,6 +1,8 @@
 ## Table of Contents
 
-## How to register?
+[How do I log in?](#
+
+## How do I log in?
 Currently, only members of the OER World Map Country Champion Network (CCN) have been registered as contributors on the map. To log in, please click on the "Log in" button in the upper right corner of the homepage and request a token to the mail address associated with your account. Follow the instructions and log in by using this token as well as your mail address. The token is valid for one session only. So if you logout or finish your session, you have to request a new token in order to log in again.
 
 ## How can I add or modify entries?
