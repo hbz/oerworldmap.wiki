@@ -1,13 +1,11 @@
-## Table of Contents
-
-[How do I log in?](#how-do-i-log-in)
-[How can I add or modify entries?](how-can-i-add-or-modify-entries)
-[Which data can I add or modify?](#which-data-can-i-add-or-modify)
-[Service, Organisation or Project?](#service-organisation-or-project)
-[How to add locations?](#how-to-add-locations)
-[How to add levels and fields of education?](#how-to-add-levels-and-fields-of-education)
-[What about this error message?]()
-[How do I provide feedback to the developing team?]()
+- [How do I log in?](#how-do-i-log-in)
+- [How can I add or modify entries?](how-can-i-add-or-modify-entries)
+- [Which data can I add or modify?](#which-data-can-i-add-or-modify)
+- [Service, Organisation or Project?](#service-organisation-or-project)
+- [How to add locations?](#how-to-add-locations)
+- [How to add levels and fields of education?](#how-to-add-levels-and-fields-of-education)
+- [What about this error message?](#what-about-this-error-message)
+- [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
 
 ## How do I log in?
 Currently, only members of the OER World Map Country Champion Network (CCN) have been registered as contributors on the map. To log in, please click on the "Log in" button in the upper right corner of the homepage and request a token to the mail address associated with your account. Follow the instructions and log in by using this token as well as your mail address. The token is valid for one session only. So if you logout or finish your session, you have to request a new token in order to log in again.
