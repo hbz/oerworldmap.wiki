@@ -1,6 +1,13 @@
 ## Table of Contents
 
-[How do I log in?](#
+[How do I log in?](#how-do-i-log-in)
+[How can I add or modify entries?](how-can-i-add-or-modify-entries)
+[Which data can I add or modify?](#which-data-can-i-add-or-modify)
+[Service, Organisation or Project?](#service-organisation-or-project)
+[How to add locations?](#how-to-add-locations)
+[How to add levels and fields of education?](#how-to-add-levels-and-fields-of-education)
+[What about this error message?]()
+[How do I provide feedback to the developing team?]()
 
 ## How do I log in?
 Currently, only members of the OER World Map Country Champion Network (CCN) have been registered as contributors on the map. To log in, please click on the "Log in" button in the upper right corner of the homepage and request a token to the mail address associated with your account. Follow the instructions and log in by using this token as well as your mail address. The token is valid for one session only. So if you logout or finish your session, you have to request a new token in order to log in again.
@@ -46,13 +53,8 @@ Nevertheless we found that it sometimes can be to time consuming to add an organ
 ## How to add levels and fields of education?
 As you all know we are using ISCED levels and ISCED based fields of education to describe services. We believe that this will make it much easier for users to find the contents they need. Nevertheless it has to be admitted, that ISCED is a science of its own. Deciding on the levels and especially on the fields of education can be time-consuming, especially if you are recording a service, which provides resources from different educational fields. In this case it can be helpful to start with the top level of the hierarchy, leaving out level 2-4. More information on ISCED can be found here [1] [reference missing]. 
 
-## Error messages
+## What about this error message?
 In some cases error messages can appear. Though these messages are marked in screaming red, they must not scare you. Normally these message result from an incorrect entry of data. If an error message appears, it normally means that you have to change the format of the data in one or several fields. Typical examples of this are wrong date or link formats. To find out which field needs to be changed, you can either try to understand the message, or simply proceed by try and error, deleting single field entries until you can save the data set without error.
 
-# Known Issues
-Right now, several issues are known:
-    1. OEC-Global Members Issue: If you change a dataset, which is connected to the Open Education Consortium, this can lead to a time out.
-    2. ...
-
-## How to give feedback
+## How do I provide feedback to the developing team?
 If you are registered on Github, you can easily provide feedback by opening an issue at ttps://github.com/hbz/oerworldmap/issues/new. If you prefer contacting us by mail, we invite you to send your request to info [at] oerworldmap.org or to subscribe to and start a discussion on the [OER World Map discussion email list](https://listen.hbz-nrw.de/mailman/listinfo/oerworldmap).
