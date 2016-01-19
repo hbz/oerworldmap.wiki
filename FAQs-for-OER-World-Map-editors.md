@@ -54,5 +54,8 @@ As you all know we are using ISCED levels and ISCED based fields of education to
 ## What about this error message?
 In some cases error messages can appear. Though these messages are marked in screaming red, they must not scare you. Normally these message result from an incorrect entry of data. If an error message appears, it normally means that you have to change the format of the data in one or several fields. Typical examples of this are wrong date or link formats. To find out which field needs to be changed, you can either try to understand the message, or simply proceed by try and error, deleting single field entries until you can save the data set without error.
 
+## Which format is required for dates?
+Dates have to use the format yyyy-mm-dd.
+
 ## How do I provide feedback to the developing team?
 If you are registered on Github, you can easily provide feedback by opening an issue at ttps://github.com/hbz/oerworldmap/issues/new. If you prefer contacting us by mail, we invite you to send your request to info [at] oerworldmap.org or to subscribe to and start a discussion on the [OER World Map discussion email list](https://listen.hbz-nrw.de/mailman/listinfo/oerworldmap).
