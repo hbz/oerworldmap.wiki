@@ -29,3 +29,5 @@ A service according to the OER World Map is an online offer, which aims to exist
 * tutorials
 * email lists
 * licensing tools (e.g. creative commons)
+
+# Borderline cases
