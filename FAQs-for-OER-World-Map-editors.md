@@ -5,6 +5,7 @@
 - [How to add locations?](#how-to-add-locations)
 - [How to add levels and fields of education?](#how-to-add-levels-and-fields-of-education)
 - [What about this error message?](#what-about-this-error-message)
+- [Which format is required for dates?](#which format is required for dates)
 - [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
 
 ## How do I log in?
