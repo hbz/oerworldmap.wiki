@@ -6,7 +6,7 @@
 - [How to add levels and fields of education?](#how-to-add-levels-and-fields-of-education)
 - [What about this error message?](#what-about-this-error-message)
 - [Which format is required for dates?](#which-format-is-required-for-dates)
-- [Can I include formatting and links?](#can-I-include-formatting-and-links)
+- [Can I include formatting and links?](#can-i-include-formatting-and-links)
 - [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
 
 ## How do I log in?
@@ -57,7 +57,8 @@ As you all know we are using ISCED levels and ISCED based fields of education to
 In some cases error messages can appear. Though these messages are marked in screaming red, they must not scare you. Normally these message result from an incorrect entry of data. If an error message appears, it normally means that you have to change the format of the data in one or several fields. Typical examples of this are wrong date or link formats. To find out which field needs to be changed, you can either try to understand the message, or simply proceed by try and error, deleting single field entries until you can save the data set without error.
 
 ## Which format is required for dates?
-Dates have to use the format yyyy-mm-dd.
+
+For recording dates the use of format yyyy-mm-dd is required.
 
 ## Can I include formatting and links?
 Yes, you can use [markdown](https://help.github.com/articles/markdown-basics/) to add simple formatting to you text.
