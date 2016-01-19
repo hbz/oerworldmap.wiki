@@ -59,7 +59,7 @@ In some cases error messages can appear. Though these messages are marked in scr
 Dates have to use the format yyyy-mm-dd.
 
 ## Can I include formatting and links?
-Yes, you can use markdown to add simple formatting to you text.
+Yes, you can use [markdown](https://help.github.com/articles/markdown-basics/) to add simple formatting to you text.
 
 ## How do I provide feedback to the developing team?
 If you are registered on Github, you can easily provide feedback by opening an issue at ttps://github.com/hbz/oerworldmap/issues/new. If you prefer contacting us by mail, we invite you to send your request to info [at] oerworldmap.org or to subscribe to and start a discussion on the [OER World Map discussion email list](https://listen.hbz-nrw.de/mailman/listinfo/oerworldmap).
