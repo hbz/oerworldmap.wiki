@@ -38,7 +38,7 @@ Sometimes it is difficult to decide if a service should be put on the map. To su
 - Does the site offer an search function for it`s resources? Is it possible to search for education specific qualities, e.g. related curricula?
 - Are the materials openly licensed?
 - Does the service have a name and a dedicated URL, or is is just a general portal with some resources on it?
-- How actual are the materials and the website? Does it look like the centre of a community, or does it look rather inactive?
+- How up-to-date are the materials and the website? Does it look like the centre of a community, or does it look rather inactive?
 
 ## Service, Organisation or Project?
 One lessons learned from our experience so far with mapping the world of OER is, that it is sometimes difficult to decide on the data type on an entry. Especially it can be hard to say if something is a service, an organization or a project.
