@@ -1,4 +1,5 @@
 - [How do I log in?](#how-do-i-log-in)
+- [What do I have to consider before I enter new data?](#what-do-I-have-to-consider-before-I-enter-new-data)
 - [How can I add or modify entries?](how-can-i-add-or-modify-entries)
 - [Which data can I add or modify?](#which-data-can-i-add-or-modify)
 - [What should be put on the map?](#what-should-be-put-on-the-map)
@@ -31,7 +32,7 @@ More information on our data types can be found on the [FAQ page](https://oerwor
 Clicking on one of the fields will open the correspoding template. After entering the data, please make sure that you click on "save data" at the lower end of the template. In order to modify an existing data set, please navigate to the data set and click on the pen icon in the upper right.
 
 ## Which data can I add or modify?
-All editors are allowed to input all data types for all countries. "Country champions" are not restricted to entries from "their" country. Actually we would like to encourage "country champions" to input data from other countries as well, since many countries are still lacking a world map champion!
+All editors are allowed to input all data types for all countries. The "country champions" are not restricted to entries from "their" country. Actually we would like to encourage "country champions" to input data from other countries as well, since many countries are still lacking a world map champion!
 
 At the moment every editor can also add "stories". The workflow here still needs to be defined more in detail. If you are pretty sure about the story you would like to publish, you can do so. But we also offer editorial support, so in doubt do not hesitate to contact us!
 
