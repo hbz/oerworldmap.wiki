@@ -68,8 +68,9 @@ We are using ISCED levels and ISCED based fields of education to describe servic
 
 ## What about this error message?
 In some cases error messages can appear. Though these messages are marked in screaming red, they must not scare you. We identified two wide spread cases, which cause an error message:
-1) Incorrect entry of date specification: At the moment dates require the format yyyy-mm-dd. If you receive an error message, please check if you have entered dates in a different format.
-2) Missing country selection: If you include an location, please make sure, that you also select a country from the drop down menue. Not adding a country will cause an error message.
+
+- Incorrect entry of date specification: At the moment dates require the format yyyy-mm-dd. If you receive an error message, please check if you have entered dates in a different format.
+- Missing country selection: If you include an location, please make sure, that you also select a country from the drop down menue. Not adding a country will cause an error message.
 
 ## How can I include formatting to texts?
 The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html commands.
