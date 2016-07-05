@@ -20,6 +20,7 @@ As soon as you are logged in you can see a small orange button in the left upper
 - Add Project
 - Add Story
 - Add Event
+
 More information on our data types can be found on the [FAQ page](https://oerworldmap.org/FAQ) under "What belongs on the OER World Map?"
 
 Clicking on one of the fields will open the correspoding template. After entering the data, please make sure that you click on "save data" at the lower end of the template. In order to modify an existing data set, please navigate to the data set and click on the pen icon in the upper right.
