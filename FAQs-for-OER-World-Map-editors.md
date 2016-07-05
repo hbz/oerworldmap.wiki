@@ -15,7 +15,7 @@ The registration and login process has been changed with version 1.1. Users can 
 
 **The following answers refer to users which already have editing rights.**
 
-## How do I search the data base?
+## What do I have to consider before I enter new data?
 Before you enter new data, please make sure, that the data set is not yet included in the world map. In order to do so, please use the search function of the world map. Please make sure, that you use wildcards. Example: Search for `"*stax*"` instead of "stax". We will refine the search engine soon, so that the use of wildcards will become obsolete.
 
 ## How can I add or modify entries?
@@ -31,7 +31,7 @@ More information on our data types can be found on the [FAQ page](https://oerwor
 Clicking on one of the fields will open the correspoding template. After entering the data, please make sure that you click on "save data" at the lower end of the template. In order to modify an existing data set, please navigate to the data set and click on the pen icon in the upper right.
 
 ## Which data can I add or modify?
-All editors are allowed to input all data types for all countries. "Country Champions" are not restricted to entries from "their" country. Actually we would like to encourage "country champions" to input data from other countries as well, since many countries are still lacking a world map champion!
+All editors are allowed to input all data types for all countries. "Country champions" are not restricted to entries from "their" country. Actually we would like to encourage "country champions" to input data from other countries as well, since many countries are still lacking a world map champion!
 
 At the moment every editor can also add "stories". The workflow here still needs to be defined more in detail. If you are pretty sure about the story you would like to publish, you can do so. But we also offer editorial support, so in doubt do not hesitate to contact us!
 
