@@ -20,7 +20,7 @@ The registration and login process has been changed with version 1.1. Users can 
 Before you enter new data, please make sure, that the data set is not yet included in the world map. In order to do so, please use the search function of the world map. Please make sure, that you use wildcards. Example: Search for `"*stax*"` instead of "stax". We will refine the search engine soon, so that the use of wildcards will become obsolete.
 
 ## How can I add or modify entries?
-As soon as you are logged in you can see a small orange button in the left upper corner with a plus sign on it. Clicking on it opens a pull down menue, which allows you to add following data types:
+As soon as you are logged in you can see a small orange button in the left upper corner with a plus sign on it. Clicking on it opens a pull down menu, which allows you to add following data types:
 - Add Organization
 - Add Service
 - Add Project
@@ -29,7 +29,7 @@ As soon as you are logged in you can see a small orange button in the left upper
 
 More information on our data types can be found on the [FAQ page](https://oerworldmap.org/FAQ) under "What belongs on the OER World Map?"
 
-Clicking on one of the fields will open the correspoding template. After entering the data, please make sure that you click on "save data" at the lower end of the template. In order to modify an existing data set, please navigate to the data set and click on the pen icon in the upper right.
+Clicking on one of the fields will open the corresponding template. After entering the data, please make sure that you click on "save data" at the lower end of the template. In order to modify an existing data set, please navigate to the data set and click on the pen icon in the upper right.
 
 ## Which data can I add or modify?
 All editors are allowed to input all data types for all countries. The "country champions" are not restricted to entries from "their" country. Actually we would like to encourage "country champions" to input data from other countries as well, since many countries are still lacking a world map champion!
@@ -38,7 +38,7 @@ At the moment every editor can also add "stories". The workflow here still needs
 
 ## What should be put on the map?
 Sometimes it is difficult to decide if a service should be put on the map. To support your decision ask yourself following questions:
-- Are the available ressources explicitly designed for education? 
+- Are the available resources explicitly designed for education? 
 - How many resources are available?
 - Does the site offer an search function for it`s resources? Is it possible to search for education specific qualities, e.g. related curricula?
 - Are the materials openly licensed?
@@ -49,14 +49,14 @@ All this questions serve only as indicators. If in doubt, please contact us!
 ## Service, Organisation or Project?
 One lessons learned from our experience so far with mapping the world of OER is, that it is sometimes difficult to decide on the data type on an entry. Especially it can be hard to say if something is a service, an organization or a project.
 
-The logical relation is as following: A service is an online offer which provides OER-related contents or functionalities (e.g. it helps finding, assessing, creating or publishing OER). The most important subsection of services are OER repositories. But there are many other kinds of services available (or thinkable) like authoring tools, search engines, community platforms, etc. A service is often run by a providing organization or in the case of grassrouts by a person or a group of persons. Normally the service has been developed within a project, which is often run by the same organization, which later on provided the service. So if you aim at completeness, it can be necessary to record all three types. 
+The logical relation is as following: A service is an online offer which provides OER-related contents or functionalities (e.g. it helps finding, assessing, creating or publishing OER). The most important subsection of services are OER repositories. But there are many other kinds of services available (or thinkable) like authoring tools, search engines, community platforms, etc. A service is often run by a providing organization or in the case of grassroots by a person or a group of persons. Normally the service has been developed within a project, which is often run by the same organization, which later on provided the service. So if you aim at completeness, it can be necessary to record all three types. 
 
 Example: hbz drives a project called "OER World Map". The project aims at developing the service "OER World Map". Since the launch of Version 1.0 the service "OER World Map" is provided by hbz.
 
 Nevertheless we believe that this is not always necessary. Rather it is preferable, to decide from case to case, which "degree of resolution" makes most sense. Indicators are:
 We believe that services are the most important data types, because services provide direct value to users. So in most cases, it will be most important to record the service.
 
-In most cases it will also make sense to caputure the providing organization as well. This is especially true, if the organization is a major OER agent, which offeres several services and/or runs multiple projects. As a rule, locations should be added to organizations. Once a service (or a project) is connected to an organization (via the "provider" field) the service is displayed on the map at the location of the providing organization.
+In most cases it will also make sense to capture the providing organization as well. This is especially true, if the organization is a major OER agent, which offers several services and/or runs multiple projects. As a rule, locations should be added to organizations. Once a service (or a project) is connected to an organization (via the "provider" field) the service is displayed on the map at the location of the providing organization.
 
 Including the project makes special sense if either the project does not aim at delivering a service or has not delivered the service yet. It can also make sense to add a project, if you want to provide additional information, which is related specifically to the project, like its start and end date, special lessons learned, its budget or its funder. 
 
@@ -76,7 +76,7 @@ We are using ISCED levels and ISCED based fields of education to describe servic
 In some cases error messages can appear. Though these messages are marked in screaming red, they must not scare you. We identified two wide spread cases, which cause an error message:
 
 - Incorrect entry of date specification: At the moment dates require the format yyyy-mm-dd. If you receive an error message, please check if you have entered dates in a different format.
-- Missing country selection: If you include an location, please make sure, that you also select a country from the drop down menue. Not adding a country will cause an error message.
+- Missing country selection: If you include an location, please make sure, that you also select a country from the drop down menu. Not adding a country will cause an error message.
 
 ## How can I include formatting to texts?
 The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html tags.
