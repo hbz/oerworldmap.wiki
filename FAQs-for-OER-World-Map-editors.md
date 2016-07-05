@@ -12,7 +12,7 @@
 - [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
 
 ## How do I log in?
-The registration and login process has been changed with version 1.1. Users can register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. Regular registration does not include editing rights. In order to receive editing rights, it is necessary to contact us via e-mail to info@oerworldmap.org. 
+The registration and login process has been changed with version 1.1. Users can register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. Regular registration does not include editing rights. In order to receive editing rights, it is necessary to contact us via e-mail to info [at] oerworldmap.org. 
 
 **The following answers refer to users which already have editing rights.**
 
@@ -79,7 +79,7 @@ In some cases error messages can appear. Though these messages are marked in scr
 - Missing country selection: If you include an location, please make sure, that you also select a country from the drop down menue. Not adding a country will cause an error message.
 
 ## How can I include formatting to texts?
-The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html commands.
+The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html tags.
 
 ## How do I provide feedback to the developing team?
 If you are registered on Github, you can easily provide feedback by opening an issue at ttps://github.com/hbz/oerworldmap/issues/new. If you prefer contacting us by mail, we invite you to send your request to info [at] oerworldmap.org or to subscribe to and start a discussion on the [OER World Map discussion email list](https://listen.hbz-nrw.de/mailman/listinfo/oerworldmap).
