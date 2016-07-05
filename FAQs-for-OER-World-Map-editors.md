@@ -11,7 +11,9 @@
 - [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
 
 ## How do I log in?
-The registration and login process has been changed with version 1.1. Users can register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. Regular registration does not include editing rights. In order to receive editing rights, it is necessary to contact us via e-mail to info@oerworldmap.org. The following answers refer to users which already have editing rights.
+The registration and login process has been changed with version 1.1. Users can register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. Regular registration does not include editing rights. In order to receive editing rights, it is necessary to contact us via e-mail to info@oerworldmap.org. 
+
+**The following answers refer to users which already have editing rights.**
 
 ## How do I search the data base?
 Before you enter new data, please make sure, that the data set is not yet included in the world map. In order to do so, please use the search function of the world map. Please make sure, that you use wildcards. Example: Search for `"*stax*"` instead of "stax". We will refine the search engine soon, so that the use of wildcards will become obsolete.
