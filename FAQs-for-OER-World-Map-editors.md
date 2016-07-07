@@ -10,6 +10,7 @@
 - [Which format is required for dates?](#which-format-is-required-for-dates)
 - [Can I include formatting and links?](#can-i-include-formatting-and-links)
 - [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
+- 
 
 ## How do I log in?
 The registration and login process has been changed with version 1.1. Users can register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. Regular registration does not include editing rights. In order to receive editing rights, it is necessary to contact us via e-mail to info [at] oerworldmap.org. 
@@ -82,4 +83,7 @@ In some cases error messages can appear. Though these messages are marked in scr
 The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html tags.
 
 ## How do I provide feedback to the developing team?
-If you are registered on Github, you can easily provide feedback by opening an issue at ttps://github.com/hbz/oerworldmap/issues/new. If you prefer contacting us by mail, we invite you to send your request to info [at] oerworldmap.org or to subscribe to and start a discussion on the [OER World Map discussion email list](https://listen.hbz-nrw.de/mailman/listinfo/oerworldmap).
+If you are registered on Github, you can easily provide feedback by opening an issue at ttps://github.com/hbz/oerworldmap/issues/new. If you prefer contacting us by mail, we invite you to send your request to info [at] oerworldmap[dot]org or to subscribe to and start a discussion on the [OER World Map discussion email list](https://listen.hbz-nrw.de/mailman/listinfo/oerworldmap).
+
+## How can I delete entries?
+At the moment editors cannot delete entries. If you created a data set by error and want to delete it, please send us a mail to info [at]oerworldmap[dot]org.
