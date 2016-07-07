@@ -10,7 +10,7 @@
 - [Which format is required for dates?](#which-format-is-required-for-dates)
 - [Can I include formatting and links?](#can-i-include-formatting-and-links)
 - [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
-- 
+- [How can I delete entries?](#how-can-I-delete-entries)
 
 ## How do I log in?
 The registration and login process has been changed with version 1.1. Users can register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. Regular registration does not include editing rights. In order to receive editing rights, it is necessary to contact us via e-mail to info [at] oerworldmap.org. 
