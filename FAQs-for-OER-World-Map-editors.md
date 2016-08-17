@@ -18,7 +18,7 @@ The registration and login process has been changed with version 1.1. Users can 
 **The following answers refer to users which already have editing rights.**
 
 ## What do I have to consider before I enter new data?
-Before you enter new data, please make sure, that the data set is not yet included in the world map. In order to do so, please use the search function of the world map. Please make sure, that you use wildcards. Example: Search for `"*stax*"` instead of "stax". We will refine the search engine soon, so that the use of wildcards will become obsolete.
+Before you enter new data, please make sure, that the data set is not yet included in the world map. In order to do so, please use the search function of the world map. 
 
 ## How can I add or modify entries?
 As soon as you are logged in you can see a small orange button in the left upper corner with a plus sign on it. Clicking on it opens a pull down menu, which allows you to add following data types:
