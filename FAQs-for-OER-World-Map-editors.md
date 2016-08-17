@@ -3,7 +3,7 @@
 - [How can I add or modify entries?](how-can-i-add-or-modify-entries)
 - [Which data can I add or modify?](#which-data-can-i-add-or-modify)
 - [What should be put on the map?](#what-should-be-put-on-the-map)
-- [Service, Organisation or Project?](#service-organisation-or-project)
+- [Service, Organization or Project?](#service-organization-or-project)
 - [How to add locations?](#how-to-add-locations)
 - [How to add levels and fields of education?](#how-to-add-levels-and-fields-of-education)
 - [What about this error message?](#what-about-this-error-message)
@@ -47,7 +47,7 @@ Sometimes it is difficult to decide if a service should be put on the map. To su
 - How up-to-date are the materials and the website? Does it look like the centre of a community, or does it look rather inactive?
 All this questions serve only as indicators. If in doubt, please contact us!
 
-## Service, Organisation or Project?
+## Service, Organization or Project?
 One lessons learned from our experience so far with mapping the world of OER is, that it is sometimes difficult to decide on the data type on an entry. Especially it can be hard to say if something is a service, an organization or a project.
 
 The logical relation is as following: A service is an online offer which provides OER-related contents or functionalities (e.g. it helps finding, assessing, creating or publishing OER). The most important subsection of services are OER repositories. But there are many other kinds of services available (or thinkable) like authoring tools, search engines, community platforms, etc. A service is often run by a providing organization or in the case of grassroots by a person or a group of persons. Normally the service has been developed within a project, which is often run by the same organization, which later on provided the service. So if you aim at completeness, it can be necessary to record all three types. 
