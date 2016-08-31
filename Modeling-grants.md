@@ -30,6 +30,8 @@ Graph visualization:
 
 # Using Academic Research Project Funding Ontology (ARPFO)
 
+ARPFO: http://vocab.ox.ac.uk/projectfunding
+
 See also https://twitter.com/literarymachine/status/770970328797511681.
 
 Example (turtle):
@@ -72,3 +74,4 @@ Graph visualization:
 
 Another ontology using the letters a,f,o,p,r in its akronym.
 
+FRAPO: http://purl.org/cerif/frapo/ (data model visualization: http://www.sparontologies.net/ontologies/frapo)
