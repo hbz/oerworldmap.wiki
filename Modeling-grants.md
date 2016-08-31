@@ -1,0 +1,74 @@
+# Example 1: (Super-)Projects receiving multiple grants
+
+Example (turtle):
+
+```
+@prefix ex: <http://example.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:uuid:43526b28-66f8-49bb-bf1c-c3cb8d4bbbcd>
+  a ex:Action ;
+  ex:funding [
+    a ex:Grant ;
+    ex:amount "$108,000"^^xsd:string ;
+    ex:awardDate "2014-11-17"^^xsd:string ;
+    ex:description "The North Rhine-Westphalian Library Service Center (hbz) is a ..."@en ;
+    ex:duration "17 months"^^xsd:string ;
+    ex:funder <urn:uuid:0801e4d4-3c7e-11e5-9f0e-54ee7558c81f> ;
+    ex:purpose "For the development of an OER World Map"@en
+  ] ;
+  ex:name "OER World Map"@en .
+
+<urn:uuid:0801e4d4-3c7e-11e5-9f0e-54ee7558c81f>
+  a ex:Organization ;
+  ex:name "William and Flora Hewlett Foundation"@en .
+``` 
+
+Graph visualization:
+
+![](https://app.seafile.de/f/16cd068d00/?dl=1)
+
+# Using Academic Research Project Funding Ontology (ARPFO)
+
+See also https://twitter.com/literarymachine/status/770970328797511681.
+
+Example (turtle):
+
+```
+@prefix arpfo: <http://vocab.ox.ac.uk/projectfunding#> .
+@prefix ex: <http://example.org/> .
+@prefix schema: <http://schema.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:uuid:e08975fe-acc0-4733-8496-2cfc034a120a>
+  a schema:Organization ;
+  schema:name "North Rhine-Westphalian Library Center"@en .
+
+<urn:uuid:0801e4d4-3c7e-11e5-9f0e-54ee7558c81f>
+  a arpfo:FundingBody ;
+  schema:name "William and Flora Hewlett Foundation"@en ;
+  arpfo:provides [
+    a arpfo:Funding ;
+    arpfo:funds <urn:uuid:e08975fe-acc0-4733-8496-2cfc034a120a> ;
+    arpfo:statedPurpose "For the development of an OER World Map"@en ;
+    ex:amount "$108,000"^^xsd:string ;
+    ex:awardDate "2014-11-17"^^xsd:string ;
+    schema:description "The North Rhine-Westphalian Library Service Center (hbz) is..."@en ;
+    schema:duration "P17M"^^xsd:string ;
+  ].
+
+<urn:uuid:to-be-created>
+  a schema:Service ;
+  schema:name "OER World Map"@en ;
+  schema:provider <urn:uuid:e08975fe-acc0-4733-8496-2cfc034a120a> .
+```
+
+Graph visualization:
+
+![](https://app.seafile.de/f/dfb1ef8223/?dl=1)
+
+# Using Funding, Research Administration and Projects Ontology (FRAPO)
+
+Another ontology using the letters a,f,o,p,r in its akronym.
+
