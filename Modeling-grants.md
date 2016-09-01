@@ -12,6 +12,8 @@ Generally, we could connect a grant to a project or to an organization. We have 
 
 # Projects receiving multiple consecutive grants
 
+See also https://github.com/hbz/oerworldmap/issues/256#issuecomment-239824427.
+
 Example (turtle):
 
 ```
