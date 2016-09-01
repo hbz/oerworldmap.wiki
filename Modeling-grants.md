@@ -79,3 +79,35 @@ Usage of ARPFO in the wild:
 Another ontology using the letters a,f,o,p,r in its akronym.
 
 FRAPO: http://purl.org/cerif/frapo/ (data model visualization: http://www.sparontologies.net/ontologies/frapo)
+
+*Example* (turtle. using FRAPO for approach outlined in Example 1:
+
+```
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix frapo: <http://purl.org/cerif/frapo/> .
+@prefix schema: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+<urn:uuid:43526b28-66f8-49bb-bf1c-c3cb8d4bbbcd>
+  a foaf:Project ;
+  frapo:isFundedBy [
+    a frapo:Grant ;
+    frapo:hasGrantNumber "23439" ;
+    frapo:hasMonetaryValue "$108,000"^^xsd:string ;
+    frapo:hasAwardDate "2014-11-17"^^xsd:string ;
+    schema:description "The North Rhine-Westphalian Library Service Center (hbz) is a ..."@en ;
+    frapo:hasTemporalDuration "17 months"^^xsd:string ;
+    frapo:isFundedBy <urn:uuid:0801e4d4-3c7e-11e5-9f0e-54ee7558c81f> ;
+    ex:purpose "For the development of an OER World Map"@en
+  ] ;
+  schema:name "OER World Map"@en .
+
+<urn:uuid:0801e4d4-3c7e-11e5-9f0e-54ee7558c81f>
+  a ex:Organization ;
+  schema:name "William and Flora Hewlett Foundation"@en .
+```
+
+**Graph visualization**:
+
+![](https://app.seafile.de/f/8436a4d391/?dl=1)
