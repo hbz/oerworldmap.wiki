@@ -8,7 +8,7 @@ Generally, we could connect a grant to a project or to an organization. We have 
 
 ## Connecting grants to organizations
 
-See also https://github.com/hbz/oerworldmap/issues/256#issuecomment-243471959.
+See also https://github.com/hbz/oerworldmap/issues/256#issuecomment-243471959 & https://github.com/hbz/oerworldmap/issues/256#issuecomment-243476431.
 
 ![](https://app.seafile.de/f/20966d6e84/?dl=1)
 
