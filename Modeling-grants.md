@@ -1,3 +1,15 @@
+# Basic questions
+
+Generally, we could connect a grant to a project or to an organization. We have to decide which is better.
+
+## Connecting grants to projects
+
+![](https://app.seafile.de/f/14d550a2e7/?dl=1)
+
+## Connecting grants to organizations
+
+![](https://app.seafile.de/f/20966d6e84/?dl=1)
+
 # Projects receiving multiple consecutive grants
 
 Example (turtle):
