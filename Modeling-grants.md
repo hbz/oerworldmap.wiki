@@ -14,6 +14,12 @@ See also:
 - https://github.com/hbz/oerworldmap/issues/256#issuecomment-243471959
 - https://github.com/hbz/oerworldmap/issues/256#issuecomment-243476431.
 
+## 1 grant 1 project
+
+This idea was brought forward by @literarymachine. Currently we have one project "OER World Map" on the map. With this approach, each funding phase would be a separate project – which it actually is at hbz.
+
+![](https://app.seafile.de/f/3e9932fc12/?dl=1)
+
 # Projects receiving multiple consecutive grants
 
 See also https://github.com/hbz/oerworldmap/issues/256#issuecomment-239824427.
