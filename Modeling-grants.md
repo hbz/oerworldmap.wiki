@@ -34,7 +34,7 @@ ARPFO: http://vocab.ox.ac.uk/projectfunding
 
 See also https://twitter.com/literarymachine/status/770970328797511681.
 
-Example (turtle):
+**Example** (turtle):
 
 ```
 @prefix arpfo: <http://vocab.ox.ac.uk/projectfunding#> .
@@ -69,6 +69,10 @@ Example (turtle):
 Graph visualization:
 
 ![](https://app.seafile.de/f/dfb1ef8223/?dl=1)
+
+Usage of ARPFO in the wild:
+
+- http://aksw.org/model/export/?m=http%3A%2F%2Faksw.org%2F&f=turtle (only the properties `endDate` and `startDate` are used.)
 
 # Using Funding, Research Administration and Projects Ontology (FRAPO)
 
