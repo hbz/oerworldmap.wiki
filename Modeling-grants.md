@@ -76,7 +76,7 @@ FRAPO: http://purl.org/cerif/frapo/ (data model visualization: http://www.sparon
     frapo:hasAwardDate "2014-11-17"^^xsd:string ;
     schema:description "The North Rhine-Westphalian Library Service Center (hbz) is a ..."@en ;
     frapo:hasTemporalDuration "17 months"^^xsd:string ;
-    frapo:isFundedBy <urn:uuid:0801e4d4-3c7e-11e5-9f0e-54ee7558c81f> ;
+    frapo:isAwardedBy <urn:uuid:0801e4d4-3c7e-11e5-9f0e-54ee7558c81f> ;
     ex:purpose "For the development of an OER World Map"@en
   ] ;
   schema:name "OER World Map"@en .
