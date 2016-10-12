@@ -2,7 +2,7 @@
 
 Used library: https://github.com/pimterry/loglevel
 
-To activate logging, execute `log.enableAll()` in the console (logging level is saved in LocalStorage). To keep the logging output clear, prefix all debug messages with the behaviour name in all-caps. Only leave logging messages in the commits if they are needed for clarification of what is going on in the long term.
+To activate logging, execute `log.enableAll()` in the console (logging level is saved in LocalStorage). To keep the logging output clear, prefix all debug messages with the behaviour name in all-caps. Only leave logging messages in the commits if they are needed for clarification of what is going on in the long term. Use log.debug() for longterm logging.
 
 # Behaviour Attachment
 
