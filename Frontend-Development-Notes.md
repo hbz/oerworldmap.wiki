@@ -13,3 +13,12 @@ When content is shown in a modal, behaviours are attached afterwards for three r
 - some behaviours might need the elements to be visible
 
 **10.10.2016** Moving away from planed attribute logic with `[data-attache~="foo"] [data-behaviour~="foo"]`, that was introduced with form widgets to keep them from being attached before forms are moved to modal. Therefore introduced a general `[data-dont-behave]` attribute to leave out markup during attaching. This is easier to implement completely because less markup needs to be touched.
+
+# Diacritic Insensitive Typeaheads
+
+For now realized this along to the solution described here: https://github.com/twitter/typeahead.js/issues/271#issuecomment-121720571 ... which is till lacking of corresponding highlighting. There are some issues/discussions inside the official typeahead repo and corresponding forks:
+
+- https://github.com/corejavascript/typeahead.js/pull/51
+- https://github.com/wakingrufus/typeahead.js
+
+Tried the latest version of wakingrufus, without success.
