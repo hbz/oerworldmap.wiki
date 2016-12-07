@@ -7,7 +7,7 @@
 # Action Buttons
 Placed under subtitle.
 - Event: Participation – `I'm attending`
-- Organization: Membership – "I'm a Member`
+- Organization: Membership – `I'm a Member`
 - Project: Participation `I'm a Participant`
 Maybe use a general action icon: hand, explanation mark, flag
 
