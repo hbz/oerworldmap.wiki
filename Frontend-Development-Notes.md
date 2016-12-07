@@ -25,4 +25,11 @@ Tried the latest version of wakingrufus, without success.
 
 # Search as I move the map
 
-**7.12.2016** For now it's activated by default. To avoid narrowing on single resource click, the zoom to highlighted pins was deactivated in case of a visible index column. An alternative would be to deactivate "Search as I move the map" by default and activate it on cluster click. Afterwards it will stay active until the next reload of the index column. To deactivate it on single resource click would be confusing, as the list would become longer then.
+**7.12.2016**
+
+For now it's activated by default. To avoid narrowing on single resource click, the zoom to highlighted pins was deactivated in case of a visible index column. An alternative would be to deactivate "Search as I move the map" by default and activate it on cluster click. Afterwards it will stay active until the next reload of the index column. To deactivate it on single resource click would be confusing, as the list would become longer then.
+
+It turns out this is not sufficient: the maps layout function after paging causes the map extent being reset to the complete result and there is no reliable way to set the map extent so that the list stays unchanged after a third column appears. This will be fixed by two modifications:
+
+1. The map's `restrictListToExtent()` will only sort out the list, if the maps resolution or center change was caused by mouse interaction.
+2. When index column isn't reloaded, map doesn't get refocussed.
