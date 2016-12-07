@@ -15,7 +15,8 @@ Maybe use a general action icon: hand, explanation mark, flag
 Can be activated via bell icon next to gear icon and managed via modal "subscriptions" in the user menu. Alternative icons: bookmark, eye
 
 # Order dropdown
-In the line with the number of entities shown, options:
+In the line with the number of entities shown.
+Options:
 - Relevance
 - Alphabetic
 - Date created
