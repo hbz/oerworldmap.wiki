@@ -9,12 +9,17 @@ Placed under subtitle.
 - Event: Participation – "I'm attending"
 - Organization: Membership – "I'm a Member"
 - Project: Participation "I'm a Participant"
+Maybe use a general action icon: hand, explanation mark, flag
 
 # Subscription
 Can be activated via bell icon next to gear icon and managed via modal "subscriptions" in the user menu. Alternative icons: bookmark, eye
 
 # Order dropdown
-...
+In the line with the number of entities shown, options:
+- Relevance
+- Alphabetic
+- Date created
+- Date modified
 
 # Subtitles
 first suggestion for reworked subtitles
@@ -38,6 +43,9 @@ Startdate, Enddate, (Status,) Location (City, Country)
 Date, Author, Original Publication
 
 # Other TODOs
-
 - Add alternate name to all titles
 - Remove markdown for teaser
+- Move story to right end in type filter
+- Make type filter reset all other filters
+- Increase width of modals, maybe two kinds
+- Tryout markdown editor (https://simplemde.com)
