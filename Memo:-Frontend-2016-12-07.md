@@ -11,7 +11,7 @@ Placed under subtitle.
 - Project: Participation "I'm a Participant"
 
 # Subscription
-Can be activated via bell icon next to gear icon and managed via modal "subscriptions" in the user menu.
+Can be activated via bell icon next to gear icon and managed via modal "subscriptions" in the user menu. Alternative icons: bookmark, eye
 
 # Order dropdown
 ...
