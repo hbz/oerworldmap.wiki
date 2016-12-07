@@ -2,17 +2,17 @@
 - Weekdaya and day of month into calendar sheet
 - When type filter is set to event, calendar view is always active
 - Calendar view has dropdown to select start (today, this year, all) – first iteration could be all scrolled to today
-- Action button "I'm attending"
+- Action button `I'm attending`
 
 # Action Buttons
 Placed under subtitle.
-- Event: Participation – "I'm attending"
-- Organization: Membership – "I'm a Member"
-- Project: Participation "I'm a Participant"
+- Event: Participation – `I'm attending`
+- Organization: Membership – "I'm a Member`
+- Project: Participation `I'm a Participant`
 Maybe use a general action icon: hand, explanation mark, flag
 
 # Subscription
-Can be activated via bell icon next to gear icon and managed via modal "subscriptions" in the user menu. Alternative icons: bookmark, eye
+Can be activated via bell icon next to gear icon and managed via modal `Subscriptions` in the user menu. Alternative icons: bookmark, eye
 
 # Order dropdown
 In the line with the number of entities shown.
