@@ -16,6 +16,7 @@ Can be activated via bell icon next to gear icon and managed via modal "subscrip
 
 # Order dropdown
 In the line with the number of entities shown.
+
 Options:
 - Relevance
 - Alphabetic
@@ -50,3 +51,7 @@ Date, Author, Original Publication
 - Make type filter reset all other filters
 - Increase width of modals, maybe two kinds
 - Tryout markdown editor (https://simplemde.com)
+
+# Other Topics
+- Search as I move the map, results see here:  
+https://github.com/hbz/oerworldmap/wiki/Frontend-Development-Notes#search-as-i-move-the-map
