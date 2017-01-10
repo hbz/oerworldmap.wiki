@@ -87,3 +87,5 @@ If you are registered on Github, you can easily provide feedback by opening an i
 
 ## How can I delete entries?
 At the moment editors cannot delete entries. If you created a data set by error and want to delete it, please send us a mail to info [at]oerworldmap[dot]org.
+
+Back to [oerworldmap.org](https://oerworldmap.org/)
