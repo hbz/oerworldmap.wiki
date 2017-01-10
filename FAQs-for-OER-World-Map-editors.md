@@ -64,7 +64,7 @@ Including the project makes special sense if either the project does not aim at 
 If you find it hard to decide on how to model a special constellation, as always, please do not hesitate to contact us at info [at] oerworldmap.org!
 
 ## How to add locations?
-In order to generate a pin on the map, it is needed to add the longitude and latitude of the related location. Right now we are using LatLong.net for this. In order to do so, please follow the link provided in the template, enter the address into LatLong.net and copy and paste the provided coordinates.
+Simply type your address into the search field opening when you click on “Search Location …” and choose the best fitting suggestion from the pull-down menu. If you cannot find the exact address, try omitting the house number or enter only the city. Then drag the pin to the correct location and fill in the details below.
 
 Entering a location for a service is special: We believe that the real location of a service is the web. Therefore we argue, that a service has no location and that the pins on the map can only refer to the location of the organization, which is providing the service. *So the "regular" way to locate a service on the map is to add the providing organization first and than link the service to this organization via the "provider field"*. 
 
