@@ -1,16 +1,15 @@
 - [How do I log in?](#how-do-i-log-in)
-- [What do I have to consider before I enter new data?](#what-do-I-have-to-consider-before-I-enter-new-data)
-- [How can I add or modify entries?](how-can-i-add-or-modify-entries)
+- [What do I have to consider before I enter new data?](#what-do-i-have-to-consider-before-i-enter-new-data)
+- [How can I add or modify entries?](#how-can-i-add-or-modify-entries)
 - [Which data can I add or modify?](#which-data-can-i-add-or-modify)
 - [What should be put on the map?](#what-should-be-put-on-the-map)
 - [Service, Organization or Project?](#service-organization-or-project)
 - [How to add locations?](#how-to-add-locations)
-- [How to add levels and fields of education?](#how-to-add-levels-and-fields-of-education)
-- [What about this error message?](#what-about-this-error-message)
-- [Which format is required for dates?](#which-format-is-required-for-dates)
-- [Can I include formatting and links?](#can-i-include-formatting-and-links)
+- [How to add levels and subjects of education?](#how-to-add-levels-and-subjects-of-education)
+- [How can I include formatting to texts?](#how-can-i-include-formatting-to-texts)
 - [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
 - [How can I delete entries?](#how-can-i-delete-entries)
+
 
 ## How do I log in?
 The registration and login process has been changed with version 1.1. Users can register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. Regular registration does not include editing rights. In order to receive editing rights, it is necessary to contact us via e-mail to info [at] oerworldmap.org. 
@@ -72,12 +71,6 @@ Nevertheless we found that in some exceptional cases it is necessary to add a lo
 
 ## How to add levels and subjects of education?
 We are using ISCED levels and ISCED based fields of education to describe services. We believe that this will make it much easier for users to find the contents they need. Nevertheless it has to be admitted, that ISCED is a science of its own. Deciding on the levels and especially on the subjects of education can be time-consuming, especially if you are recording a service, which provides resources from different educational fields. In this case it can be helpful to start with the top level of the hierarchy, leaving out level 2-4. [More information on ISCED can be found here](http://www.uis.unesco.org/Education/Pages/international-standard-classification-of-education.aspx). 
-
-## What about this error message?
-In some cases error messages can appear. Though these messages are marked in screaming red, they must not scare you. We identified two wide spread cases, which cause an error message:
-
-- Incorrect entry of date specification: At the moment dates require the format yyyy-mm-dd. If you receive an error message, please check if you have entered dates in a different format.
-- Missing country selection: If you include an location, please make sure, that you also select a country from the drop down menu. Not adding a country will cause an error message.
 
 ## How can I include formatting to texts?
 The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html tags.
