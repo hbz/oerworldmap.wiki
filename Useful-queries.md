@@ -1,5 +1,7 @@
 # Useful queries
-### Enter into the searchfield:
+### Searching for what an editor ever did on the World Map
+
+Enter into the searchfield:
 
 author:name@url.org
 
