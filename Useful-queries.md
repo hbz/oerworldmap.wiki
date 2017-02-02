@@ -1,5 +1,5 @@
 # Useful queries
-* Enter into the searchfield:
+### Enter into the searchfield:
 
 author:name@url.org
 
