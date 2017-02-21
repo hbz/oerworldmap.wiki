@@ -55,3 +55,16 @@ Date, Author, Original Publication
 # Other Topics
 - Search as I move the map, results see here:  
 https://github.com/hbz/oerworldmap/wiki/Frontend-Development-Notes#search-as-i-move-the-map
+
+# Notes Pagereview January 11th
+
+- tooltipps on countrys: Don’t show Information about country champion if there is no country champion existing
+- show tooltips for filter-button 
+- redefine boundingbox 
+- redefine recent-additions-icon
+- „Join us in mapping the world!“ should lead to sign-up-process
+- replace "login" with icon 
+- cluster are not meaningful > resolve cluster
+- "country champion“ is mistakable 
+- highlight active links to static sites in main navigation (font-colour: orange) 
+- leaving a static site and returning to the map, the map should display the previous bounding (same behaviour as a modal)
