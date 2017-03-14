@@ -58,6 +58,10 @@ https://github.com/hbz/oerworldmap/wiki/Frontend-Development-Notes#search-as-i-m
 
 # Notes Pagereview January 11th
 
+- Splashscreen
+- Clustering
+- Country View
+
 - tooltipps on countrys: Don’t show Information about country champion if there is no country champion existing
 - show tooltips for filter-button 
 - redefine boundingbox 
