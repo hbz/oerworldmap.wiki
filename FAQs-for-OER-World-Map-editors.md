@@ -2,8 +2,8 @@
 - [What do I have to consider before I enter new data?](#what-do-i-have-to-consider-before-i-enter-new-data)
 - [How can I add or modify entries?](#how-can-i-add-or-modify-entries)
 - [Which data can I add or modify?](#which-data-can-i-add-or-modify)
-- [What should be put on the map?](#what-should-be-put-on-the-map)
 - [Service, Organization or Project?](#service-organization-or-project)
+- [Should this service be put on the map?](#should-this-service-be-put-on-the-map)
 - [How to add locations?](#how-to-add-locations)
 - [How to add levels and subjects of education?](#how-to-add-levels-and-subjects-of-education)
 - [How can I include formatting to texts?](#how-can-i-include-formatting-to-texts)
@@ -12,9 +12,7 @@
 
 
 ## How do I log in?
-The registration and login process has been changed with version 1.1. Users can register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. Regular registration does not include editing rights. In order to receive editing rights, it is necessary to contact us via e-mail to info [at] oerworldmap.org. 
-
-**The following answers refer to users which already have editing rights.**
+Please register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. The registration includes getting editing rights for the OER World Map.
 
 ## What do I have to consider before I enter new data?
 Before you enter new data, please make sure, that the data set is not yet included in the world map. In order to do so, please use the search function of the world map. 
@@ -32,19 +30,9 @@ More information on our data types can be found on the [FAQ page](https://oerwor
 Clicking on one of the fields will open the corresponding template. After entering the data, please make sure that you click on "save data" at the lower end of the template. In order to modify an existing data set, please navigate to the data set and click on the pen icon in the upper right.
 
 ## Which data can I add or modify?
-All editors are allowed to input all data types for all countries. The "country champions" are not restricted to entries from "their" country. Actually we would like to encourage "country champions" to input data from other countries as well, since many countries are still lacking a world map champion!
+All registered users are allowed to input all data types for all countries. The "country champions" are not restricted to entries from "their" country. Actually we would like to encourage "country champions" to input data from other countries as well, since many countries are still lacking a world map champion!
 
-At the moment every editor can also add "stories". The workflow here still needs to be defined more in detail. If you are pretty sure about the story you would like to publish, you can do so. But we also offer editorial support, so in doubt do not hesitate to contact us!
-
-## What should be put on the map?
-Sometimes it is difficult to decide if a service should be put on the map. To support your decision ask yourself following questions:
-- Are the available resources explicitly designed for education? 
-- How many resources are available?
-- Does the site offer an search function for it`s resources? Is it possible to search for education specific qualities, e.g. related curricula?
-- Are the materials openly licensed?
-- Does the service have a name and a dedicated URL, or is is just a general portal with some resources on it?
-- How up-to-date are the materials and the website? Does it look like the centre of a community, or does it look rather inactive?
-All this questions serve only as indicators. If in doubt, please contact us!
+All registered users can also add "stories". If you are pretty sure about the story you would like to publish, you can do so. But we also offer editorial support, so in doubt do not hesitate to contact us!
 
 ## Service, Organization or Project?
 One lessons learned from our experience so far with mapping the world of OER is, that it is sometimes difficult to decide on the data type on an entry. Especially it can be hard to say if something is a service, an organization or a project.
@@ -62,23 +50,33 @@ Including the project makes special sense if either the project does not aim at 
 
 If you find it hard to decide on how to model a special constellation, as always, please do not hesitate to contact us at info [at] oerworldmap.org!
 
+## Should this service be put on the map?
+Sometimes it is difficult to decide if a service should be put on the map. To support your decision ask yourself following questions:
+- Are the available resources explicitly designed for education? 
+- How many resources are available?
+- Does the site offer an search function for it`s resources? Is it possible to search for education specific qualities, e.g. related curricula?
+- Are the materials openly licensed?
+- Does the service have a name and a dedicated URL, or is is just a general portal with some resources on it?
+- How up-to-date are the materials and the website? Does it look like the centre of a community, or does it look rather inactive?
+All this questions serve only as indicators. If in doubt, please contact us!
+
 ## How to add locations?
 Simply type your address into the search field opening when you click on “Search Location …” and choose the best fitting suggestion from the pull-down menu. If you cannot find the exact address, try omitting the house number or enter only the city. Then drag the pin to the correct location and fill in the details below.
 
-Entering a location for a service is special: We believe that the real location of a service is the web. Therefore we argue, that a service has no location and that the pins on the map can only refer to the location of the organization, which is providing the service. *So the "regular" way to locate a service on the map is to add the providing organization first and than link the service to this organization via the "provider field"*. 
+Entering a location for a service or a project is special: We believe that the real location of a service is the web. Therefore we argue, that a service has no location and that the pins on the map can only refer to the location of the organization, which is providing the service. *So the "regular" way to locate a service on the map is to add the providing organization and link the service to this organization via the "provider field"*. 
 
-Nevertheless we found that in some exceptional cases it is necessary to add a location directly to a service or a project. We therefore added an address field in the service and the project template as well. The address section of the service takes priority to the address of a linked organization. So if the address directly connected to a service is different to the address of a related organization, the address of the service will be displayed on the map. This allows to locate e.g. a project, which focuses on the use of OER in Africa, in Africa, even if the driving organizations are located in different parts of the world.
+Nevertheless we found that in some exceptional cases it is necessary to add a location directly to a service or a project. We therefore added an address field in the service and the project template as well. The address section of the service or project takes priority to the address of a linked organization. So if the address directly connected to a service or project is different to the address of a related organization, the address of the service or project will be displayed on the map. This allows to locate e.g. a project, which focuses on the use of OER in Africa, in Africa, even if the driving organizations are located in different parts of the world.
 
 ## How to add levels and subjects of education?
 We are using ISCED levels and ISCED based fields of education to describe services. We believe that this will make it much easier for users to find the contents they need. Nevertheless it has to be admitted, that ISCED is a science of its own. Deciding on the levels and especially on the subjects of education can be time-consuming, especially if you are recording a service, which provides resources from different educational fields. In this case it can be helpful to start with the top level of the hierarchy, leaving out level 2-4. [More information on ISCED can be found here](http://www.uis.unesco.org/Education/Pages/international-standard-classification-of-education.aspx). 
 
 ## How can I include formatting to texts?
-The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html tags.
+The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html tags or markdown syntax.
 
 ## How do I provide feedback to the developing team?
 If you are registered on Github, you can easily provide feedback by opening an issue at https://github.com/hbz/oerworldmap/issues/new. If you prefer contacting us by mail, we invite you to send your request to info [at] oerworldmap[dot]org or to subscribe to and start a discussion on the [OER World Map discussion email list](https://listen.hbz-nrw.de/mailman/listinfo/oerworldmap).
 
 ## How can I delete entries?
-At the moment editors cannot delete entries. If you created a data set by error and want to delete it, please send us a mail to info [at]oerworldmap[dot]org.
+At the moment users cannot delete entries. If you created a data set by error and want to delete it, please send us a mail to info [at]oerworldmap[dot]org.
 
 Back to [oerworldmap.org](https://oerworldmap.org/)
