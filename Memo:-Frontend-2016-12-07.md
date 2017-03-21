@@ -42,7 +42,7 @@ Startdate, Enddate, (Status,) Operator
 Startdate, Enddate, (Status,) Location (City, Country)
 
 - **Story**  
-Date, Author, Original Publication
+Date, Author, (Original Publication)
 
 # Other TODOs
 - Add alternate name to all titles
