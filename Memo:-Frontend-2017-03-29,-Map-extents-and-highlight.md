@@ -33,3 +33,8 @@
 # On page transition
  - no zoom or center
  - highlight as on initial page load
+
+## * to Country
+ - zoom fit country extent
+ - center center country extent
+ - highlight none
