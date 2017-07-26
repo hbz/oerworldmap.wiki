@@ -13,49 +13,33 @@
 
 ## Wie logge ich mich ein?
 Bitter registrieren Sie sich und wählen Sie ein Passwort. Um sich zu registrieren und später einzuloggen verwenden Sie bitte den Login-Button oben rechts. Wenn Sie registriert sind, haben sie automatisch Schreibrechte auf der OER World Map.
-((((Please register and choose a personal password. The registration and login mask can be found in the upper right corner of the screen. The registration includes getting editing rights for the OER World Map.
 
 ## Was muss ich beachten, bevor ich neue Daten eingeben?
-Bevor Sie neue Daten eingeben, stellen Sie bitte sicher, dass der Eintrag, den Sie anlegen möchten, auf der OER World Map noch nicht vorhanden ist. Verwenden Sie dazu bitte die Suchfunktion auf der World Map.
-((((Before you enter new data, please make sure, that the data set is not yet included in the world map. In order to do so, please use the search function of the world map. 
+Bevor Sie neue Daten eingeben, prüfen Sie bitte, ob der Eintrag, den Sie anlegen möchten, auf der OER World Map bereits vorhanden ist. Verwenden Sie dazu bitte die Suchfunktion auf der World Map.
 
 ## Wie kann ich Einträge hinzufügen oder verändern?
-Sobald Sie eingelogged sind, sehen Sie eine orangene Schaltfläche mit einen Plus-Zeichen darauf. Wenn Sie auf diese Schaltfäche klicken, öffnet sich ein Menü, über das Sie die folgenden Datentypen eingeben können:
-- Organisation hinzufügen
-- Projekt hinzufügen
-- Story hinzufügen
-- Veranstaltung hinzufügen
-- Veröffentlichung hinzufügen
+Sobald Sie eingelogget sind, sehen Sie links oben eine orangene Schaltfläche mit einen Plus-Zeichen darauf. Wenn Sie auf diese Schaltfäche klicken, öffnet sich ein Menü, über das Sie die folgenden Datentypen eingeben können:
+- Organisation
+- Projekt
+- Story
+- Veranstaltung
+- Veröffentlichung
 
-Weitere Informationen zu unseren Datentypen finden Sie auf der [FAQ-Seite]((((((((((() unter "Was gehört auf die OER World Map?"
+Weitere Informationen zu unseren Datentypen finden Sie auf der [FAQ-Seite](https://oerworldmap.org/FAQ) unter "Was gehört auf die OER World Map?" Wenn Sie auf einen der Menuepunkte klicken, öffnet sich das zugehörige Eingabe-Formular. 
 
-Wenn Sie auf eine der Schaltflächen klicken, öffnet sich das zugehörige Eingabe-Formular. Um bereits vorhandene Datensätze zu bearbeiten, öffnen Sie diesen Datensatz und klicken Sie auf das kleine Stift-Icon rechts oben, es öffnet isch das Eingabeformular mit den bereits vorhanden Daten.
-
-As soon as you are logged in you can see a small orange button in the left upper corner with a plus sign on it. Clicking on it opens a pull down menu, which allows you to add following data types:
-- Add Organization
-- Add Service
-- Add Project
-- Add Story
-- Add Event
-
-((((More information on our data types can be found on the [FAQ page](https://oerworldmap.org/FAQ) under "What belongs on the OER World Map?"
-
-((((Clicking on one of the fields will open the corresponding template. After entering the data, please make sure that you click on "save data" at the lower end of the template. In order to modify an existing data set, please navigate to the data set and click on the pen icon in the upper right.
+Um bereits vorhandene Datensätze zu bearbeiten, navigieren Sie zu diesem Datensatz und klicken Sie auf das kleine Stift-Icon rechts oben. Es öffnet sich das Eingabeformular mit den bereits vorhanden Daten.
 
 ## Welche Daten kann ich hinzufügen oder ändern?
-Alle registrierten Nutzer dürfen alle Datentypen für alle Länder anlegen und ändern. Die Country Champions sind nicht auf "ihr" Land beschränkt. Im Gegenteil, wir möchten Besonders die Country Champions ermutigen auch Daten für andere Länder einzugeben, da nicht alle Länder Country Champions haben.
+Alle registrierten Nutzer dürfen alle Datentypen für alle Länder anlegen und ändern. Die Country Champions sind nicht auf "ihr" Land beschränkt. Im Gegenteil, wir möchten besonders die Country Champions ermutigen auch Daten für andere Länder einzugeben, da nicht alle Länder Country Champions haben.
 
-Alle registrierten Nutzer können auch Stories hinzufügen. Wenn Sie genau wissen, was Sie mit der Community teilen möchten, schrieben Sie Ihre Story direkt. Wir unterstützen Sie auch gerne dabei, schreiben Sie uns einfach an ##info## 
-(((All registered users are allowed to input all data types for all countries. The "country champions" are not restricted to entries from "their" country. Actually we would like to encourage "country champions" to input data from other countries as well, since many countries are still lacking a world map champion!
+Alle registrierten Nutzer können auch Stories veröffentlichen. Wenn Sie bereits genau wissen, was Sie mit der Community teilen möchten, schreiben Sie Ihre Story direkt. Wir unterstützen Sie aber auch gerne dabei, schreiben Sie uns einfach an info@oerworldmap.org.
 
-All registered users can also add "stories". If you are pretty sure about the story you would like to publish, you can do so. But we also offer editorial support, so in doubt do not hesitate to contact us!
+## Service, Organisation oder Projekt?
+Unsere Erfahrung beim Eingeben von Daten in die OER World Map hat uns gelehrt, dass es oft schwierig ist zu entscheiden welchem Datentyp ein Eintrag zugeordnet werden soll. Besonders schwierig ist es manchmal zu unterscheiden, ob etwas als Service, Organisation oder als Projekt eingetragen werden sollte.
 
-## Service, Organization or Project?
-One lessons learned from our experience so far with mapping the world of OER is, that it is sometimes difficult to decide on the data type on an entry. Especially it can be hard to say if something is a service, an organization or a project.
+Die Logik dahinter ist die Folgende: Ein Service ist ein Web-Angebot, das OER-Inhalte oder OER-bezogene Funktionalitäten bereit stellt (z.B. hilft es OER zu finden, zu bewerten, zu erstellen oder zu veröffentlichen). Die wichtigsten Typen von Services sind OER Repositories. Aber es sind noch viele andere Arten von Services vorhanden (oder denkbar) wie Autorentools, Suchmaschinen, Community-Plattformen etc. Ein Service wird oft betrieben von einer Organisation oder bei Graswurzel-Projekten von einer Person oder einer Gruppe von Personen. Normalerweise wurde der Service währen eines Projektes entwickelt, das von der gleichen Organisation durchgeführt wurde, die später den Service zur Verfügung stellt. Deshalb ist es häufig im Sinner der Vollständigkeit notwendig alle drei Datentypen einzugeben.
 
-The logical relation is as following: A service is an online offer that provides OER-related contents or functionalities (e.g. it helps finding, assessing, creating or publishing OER). The most important subsection of services are OER repositories. But there are many other kinds of services available (or thinkable) like authoring tools, search engines, community platforms, etc. A service is often run by a providing organization or in the case of grassroots by a person or a group of persons. Normally the service has been developed within a project, which is often run by the same organization, which later on provided the service. So if you aim at completeness, it can be necessary to record all three types. 
-
-Example: hbz drives a project called "OER World Map". The project aims at developing the service "OER World Map". Since the launch of Version 1.0 the service "OER World Map" is provided by hbz.
+Als Beispiel: Das hbz führt das Projekt "OER World Map" durch. Das Projekt zielt darauf ab, den Service "OER World Map" zu entwickeln. Seit dem Launch von Version 1.0 wird der Service "OER World Map" vom hbz bereit gestellt.
 
 Nevertheless we believe that this is not always necessary. Rather it is preferable, to decide from case to case, which "degree of resolution" makes most sense. Indicators are:
 We believe that services are the most important data types, because services provide direct value to users. So in most cases, it will be most important to record the service.
