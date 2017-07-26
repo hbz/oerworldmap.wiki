@@ -12,13 +12,13 @@
 
 
 ## Wie logge ich mich ein?
-Bitter registrieren Sie sich und wählen Sie ein Passwort. Um sich zu registrieren und später einzuloggen verwenden Sie bitte den Login-Button oben rechts. Wenn Sie registriert sind, haben sie automatisch Schreibrechte auf der OER World Map.
+Bitter registrieren Sie sich und wählen Sie ein Passwort. Um sich zu registrieren und später einzuloggen verwenden Sie bitte den Login-Button oben rechts. Wenn Sie registriert sind, haben Sie automatisch Schreibrechte auf der OER World Map.
 
 ## Was muss ich beachten, bevor ich neue Daten eingeben?
 Bevor Sie neue Daten eingeben, prüfen Sie bitte, ob der Eintrag, den Sie anlegen möchten, auf der OER World Map bereits vorhanden ist. Verwenden Sie dazu bitte die Suchfunktion auf der World Map.
 
 ## Wie kann ich Einträge hinzufügen oder verändern?
-Sobald Sie eingelogget sind, sehen Sie links oben eine orangene Schaltfläche mit einen Plus-Zeichen darauf. Wenn Sie auf diese Schaltfäche klicken, öffnet sich ein Menü, über das Sie die folgenden Datentypen eingeben können:
+Sobald Sie eingeloggt sind, sehen Sie links oben eine orangene Schaltfläche mit einem Plus-Zeichen darauf. Wenn Sie auf diese Schaltfläche klicken, öffnet sich ein Menü, über das Sie die folgenden Datentypen eingeben können:
 - Organisation
 - Projekt
 - Story
@@ -35,9 +35,9 @@ Alle registrierten Nutzer dürfen alle Datentypen für alle Länder anlegen und 
 Alle registrierten Nutzer können auch Stories veröffentlichen. Wenn Sie bereits genau wissen, was Sie mit der Community teilen möchten, schreiben Sie Ihre Story direkt. Wir unterstützen Sie aber auch gerne dabei, schreiben Sie uns einfach an info@oerworldmap.org.
 
 ## Service, Organisation oder Projekt?
-Unsere Erfahrung beim Eingeben von Daten in die OER World Map hat uns gelehrt, dass es oft schwierig ist zu entscheiden welchem Datentyp ein Eintrag zugeordnet werden soll. Besonders schwierig ist es manchmal zu unterscheiden, ob etwas als Service, Organisation oder als Projekt eingetragen werden sollte.
+Unsere Erfahrung beim Eingeben von Daten in die OER World Map hat uns gelehrt, dass es oft schwierig ist zu entscheiden, welchem Datentyp ein Eintrag zugeordnet werden soll. Besonders schwierig ist es manchmal zu unterscheiden, ob etwas als Service, Organisation oder als Projekt eingetragen werden sollte.
 
-Die Logik dahinter ist die Folgende: Ein Service ist ein Web-Angebot, das OER-Inhalte oder OER-bezogene Funktionalitäten bereit stellt (z.B. hilft es OER zu finden, zu bewerten, zu erstellen oder zu veröffentlichen). Die wichtigsten Typen von Services sind OER Repositories. Aber es sind noch viele andere Arten von Services vorhanden (oder denkbar) wie Autorentools, Suchmaschinen, Community-Plattformen etc. Ein Service wird oft betrieben von einer Organisation oder bei Graswurzel-Projekten von einer Person oder einer Gruppe von Personen. Normalerweise wurde der Service währen eines Projektes entwickelt, das von der gleichen Organisation durchgeführt wurde, die später den Service zur Verfügung stellt. Deshalb ist es häufig im Sinner der Vollständigkeit notwendig alle drei Datentypen einzugeben.
+Die Logik dahinter ist die Folgende: Ein Service ist ein Web-Angebot, das OER-Inhalte oder OER-bezogene Funktionalitäten bereit stellt (z.B. hilft es OER zu finden, zu bewerten, zu erstellen oder zu veröffentlichen). Die wichtigsten Typen von Services sind OER Repositories. Aber es sind noch viele andere Arten von Services vorhanden (oder denkbar) wie Autorentools, Suchmaschinen, Community-Plattformen etc. Ein Service wird oft betrieben von einer Organisation oder bei Graswurzel-Projekten von einer Person oder einer Gruppe von Personen. Normalerweise wurde der Service während eines Projektes entwickelt, das von der gleichen Organisation durchgeführt wurde, die später den Service zur Verfügung stellt. Deshalb ist es häufig im Sinne der Vollständigkeit notwendig alle drei Datentypen einzugeben.
 
 Als Beispiel: Das hbz führt das Projekt "OER World Map" durch. Das Projekt zielt darauf ab, den Service "OER World Map" zu entwickeln. Seit dem Launch von Version 1.0 wird der Service "OER World Map" vom hbz bereit gestellt.
 
