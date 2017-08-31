@@ -1,20 +1,20 @@
-- [How do I log in?](#how-do-i-log-in)
-- [What do I have to consider before I enter new data?](#what-do-i-have-to-consider-before-i-enter-new-data)
-- [How can I add or modify entries?](#how-can-i-add-or-modify-entries)
-- [Which data can I add or modify?](#which-data-can-i-add-or-modify)
-- [Service, Organization or Project?](#service-organization-or-project)
-- [Should this service be put on the map?](#should-this-service-be-put-on-the-map)
-- [How to add locations?](#how-to-add-locations)
-- [How to add levels and subjects of education?](#how-to-add-levels-and-subjects-of-education)
-- [How can I include formatting to texts?](#how-can-i-include-formatting-to-texts)
-- [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
-- [How can I delete entries?](#how-can-i-delete-entries)
+- [Wie logge ich mich ein?](#wie-logge-ich-mich-ein)
+- [Was muss ich beachten, bevor ich neue Daten eingebe?](#was-muss-ich-beachten,-bevor-ich-neue-daten-eingebe)
+- [Wie kann ich Einträge hinzufügen oder verändern?](#wie-kann-ich-einträge-hinzufügen-oder-verändern)
+- [Welche Daten kann ich hinzufügen oder ändern?](#welche-daten-kann-ich-hinzufügen-oder-ändern)
+- [Service, Organisation oder Projekt?](#service-organisation-or-projekt)
+- [Soll dieser Service auf die OER World Map?](#soll-dieser-service-auf-die-oer-world-map)
+- [Wie ordne ich den Einträgen einen Ort auf der Karte zu?](#wie-ordne-ich-den-einträgen-einen-ort-auf-der-karte-zu)
+- [Wie füge ich Fächer und Bildungsstufen hinzu?](#wie-füge-ich-fächer-und-bildungsstufen-hinzu)
+- [Wie kann ich Texte formatieren?](#wie-kann-ich-texte-formatieren)
+- [Wie kann ich dem Entwickler-Team Feedback geben?](#wie-kann-ich-dem-entwickler-team-feedback-geben)
+- [Wie kann ich Einträge löschen?](#wie-kann-ich-einträge-löschen)
 
 
 ## Wie logge ich mich ein?
 Um sich zu registrieren und später einzuloggen verwenden Sie den Login-Button oben rechts. Bitte registrieren Sie sich und wählen Sie ein Passwort. Ihr Nutzername beim Login ist die Mail-Adresse, mit der Sie sich registriert haben. Wenn Sie registriert sind, haben Sie automatisch Schreibrechte auf der OER World Map.
 
-## Was muss ich beachten, bevor ich neue Daten eingeben?
+## Was muss ich beachten, bevor ich neue Daten eingebe?
 Bevor Sie neue Daten eingeben, prüfen Sie bitte, ob der Eintrag, den Sie anlegen möchten, auf der OER World Map bereits vorhanden ist. Verwenden Sie dazu bitte die Suchfunktion der Map.
 
 ## Wie kann ich Einträge hinzufügen oder verändern?
@@ -53,7 +53,7 @@ Es ist dann besonders sinnvoll ein Projekt einzutragen, wenn das Projekt entwede
 
 Wenn Sie Schwierigkeiten haben, eine bestimmte Konstellation auf der OER World Map abzubilden, zögern Sie nicht, sich an uns zu wenden unter info [at] oerworldmap.org.
 
-## Sollte dieser Service auf die OER World Map?
+## Soll dieser Service auf die OER World Map?
 Manchmal ist es schwierig zu entscheiden, ob ein Service auf der OER World Map eingetragen werden sollte oder nicht. Stellen Sie sich die folgenden Fragen, um sich die Entscheidung zu erleichtern:
 - Sind die zur Verfügung gestellten Ressourcen explizit für die Bildung entwickelt worden?
 - Wie viele Ressourcen sind verfügbar?
