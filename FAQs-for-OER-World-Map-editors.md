@@ -24,10 +24,14 @@ As soon as you are logged in you can see a small orange button in the left upper
 - Add Project
 - Add Story
 - Add Event
+- Add Publication
+- Add Tool
 
 More information on our data types can be found on the [FAQ page](https://oerworldmap.org/FAQ) under "What belongs on the OER World Map?"
 
-Clicking on one of the fields will open the corresponding template. After entering the data, please make sure that you click on "save data" at the lower end of the template. In order to modify an existing data set, please navigate to the data set and click on the pen icon in the upper right.
+Clicking on one of the fields will open the corresponding template. After entering the data, please make sure that you click on "save data" at the lower end of the template. 
+
+In order to modify an existing data set, please navigate to the data set and click on the pen icon in the upper right.
 
 ## Which data can I add or modify?
 All registered users are allowed to input all data types for all countries. The "country champions" are not restricted to entries from "their" country. Actually we would like to encourage "country champions" to input data from other countries as well, since many countries are still lacking a world map champion!
@@ -42,6 +46,7 @@ The logical relation is as following: A service is an online offer that provides
 Example: hbz drives a project called "OER World Map". The project aims at developing the service "OER World Map". Since the launch of Version 1.0 the service "OER World Map" is provided by hbz.
 
 Nevertheless we believe that this is not always necessary. Rather it is preferable, to decide from case to case, which "degree of resolution" makes most sense. Indicators are:
+
 We believe that services are the most important data types, because services provide direct value to users. So in most cases, it will be most important to record the service.
 
 In most cases it will also make sense to capture the providing organization as well. This is especially true, if the organization is a major OER agent, which offers several services and/or runs multiple projects. As a rule, locations should be added to organizations. Once a service (or a project) is connected to an organization (via the "provider" field) the service is displayed on the map at the location of the providing organization.
