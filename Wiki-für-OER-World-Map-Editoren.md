@@ -57,7 +57,7 @@ Wenn Sie Schwierigkeiten haben, eine bestimmte Konstellation auf der OER World M
 Manchmal ist es schwierig zu entscheiden, ob ein Service auf der OER World Map eingetragen werden sollte oder nicht. Stellen Sie sich die folgenden Fragen, um sich die Entscheidung zu erleichtern:
 - Sind die zur Verfügung gestellten Ressourcen explizit für die Bildung entwickelt worden?
 - Wie viele Ressourcen sind verfügbar?
-- Gibt es eine Suchfunktion für die Ressourcen auf der Website? Kann nach nach bildungsspezifischen Fragestellungen gesucht werden (z.B. nach zu bestimmten Lehrplänen passenden Ressourcen)?
+- Gibt es eine Suchfunktion für die Ressourcen auf der Website? Kann nach bildungsspezifischen Fragestellungen gesucht werden (z.B. nach zu bestimmten Lehrplänen passenden Ressourcen)?
 - Sind die Materialien offen lizensiert?
 - Hat der Service einen Namen und eine eigene URL oder ist es eine großes Portal mit ein paar Ressourcen darauf?
 - Wie aktuell sind die Materialien und die Website? Sieht es wie das Zentrum einer Community aus oder eher inaktiv?
@@ -77,9 +77,9 @@ Da es sich bei der OER World Map um eine Weltkarte handelt, verwenden wir die in
 Die Beschreibungen für Organisationen, Projekte und Services können ebenso wie Teaser und Text von Storys mit HTML-Tags oder über die Markdown-Syntax formatiert werden.
 
 ## Wie kann ich dem Entwickler-Team Feedback geben?
-Wenn Sie bei Github registriert sind, können Sie Feedback geben, indem sie ein Ticket öffnen unter https://github.com/hbz/oerworldmap/issues/new. Oder Sie schicken uns ihr Feedback an info [at] oerworldmap[dot]org.
+Wenn Sie bei Github registriert sind, können Sie Feedback geben, indem sie ein Ticket öffnen unter https://github.com/hbz/oerworldmap/issues/new. Oder Sie schicken uns ihr Feedback an info [at] oerworldmap.org.
 
 ## Wie kann ich Einträge löschen?
-Im Moment können Nutzer keine Einträge löschen. Wenn Sie aus versehen einen Datensatz angelegt haben und ihn löschen wollen, schicken Sie uns eine Mail an info [at]oerworldmap[dot]org.
+Im Moment können Nutzer keine Einträge löschen. Wenn Sie aus Versehen einen Datensatz angelegt haben und ihn löschen wollen, schicken Sie uns eine Mail an info [at]oerworldmap[dot]org.
 
 Zurück zu [oerworldmap.org](https://oerworldmap.org/)
