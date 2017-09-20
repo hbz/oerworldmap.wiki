@@ -33,6 +33,7 @@
 # On page transition
  - no zoom or center
  - highlight as on initial page load
+ - IDEA: zoom out to extent of all listed resources if fragment not in viewport
 
 ## * to Country
  - zoom fit country extent
