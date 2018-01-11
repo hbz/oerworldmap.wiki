@@ -17,7 +17,7 @@ https://oerworldmap.org/contribute
 Source: https://github.com/hbz/oerworldmap/blob/master/public/pages/contribute.md
 
 https://oerworldmap.org/imprint 
-(maybe not to translate)
+(not to translate because of legal issues)
 Source: https://github.com/hbz/oerworldmap/blob/master/public/pages/imprint.md
 
 https://github.com/hbz/oerworldmap/wiki/FAQs-for-OER-World-Map-editors
