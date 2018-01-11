@@ -5,7 +5,8 @@ There are different places where the translation has to be done
 ## On Crowdin
 https://crowdin.com/project/oerworldmap
 
-## The Static Pages
+Crowdin now includes also the static pages! These have no longer to be translated separatedly.
+ 
 https://oerworldmap.org/FAQ
 Source: https://github.com/hbz/oerworldmap/blob/master/public/pages/FAQ.md
 
@@ -20,13 +21,15 @@ https://oerworldmap.org/imprint
 Source: https://github.com/hbz/oerworldmap/blob/master/public/pages/imprint.md
 
 https://github.com/hbz/oerworldmap/wiki/FAQs-for-OER-World-Map-editors
-Translate to new document in the github wiki
-__Links to this document have to be adjusted manually, I think__
 
 ## Lists
-* List of countries (there is a german list used)
-* List of languages (there is a german list used)
+* List of countries (there is a german list used automatically, Felix can set a link to existing lists)
+* List of languages (there is a german list used automatically, Felix can set a link to existing lists)
 * List of subjects
-* List of licences (I created a list for German)
-* List of grade levels (I created a list for German)
+https://github.com/hbz/oerworldmap/blob/master/public/json/esc.json
+* List of licences 
+https://github.com/hbz/oerworldmap/blob/master/public/json/licenses.json
+* List of grade levels
+https://github.com/hbz/oerworldmap/commit/ab4c4114b0c3243b8d755ce551a3cca8f4366237
 * List of educational sectors
+https://github.com/hbz/oerworldmap/blob/179fe59133deb75b8503b15318adf0d057d1d1a7/public/json/sectors.json
