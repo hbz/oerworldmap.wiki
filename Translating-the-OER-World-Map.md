@@ -33,3 +33,7 @@ https://github.com/hbz/oerworldmap/blob/master/public/json/licenses.json
 https://github.com/hbz/oerworldmap/commit/ab4c4114b0c3243b8d755ce551a3cca8f4366237
 * List of educational sectors
 https://github.com/hbz/oerworldmap/blob/179fe59133deb75b8503b15318adf0d057d1d1a7/public/json/sectors.json
+
+## In the github-Wiki
+https://github.com/hbz/oerworldmap/wiki/FAQs-for-OER-World-Map-editors
+????? Wie bindet man dann die neue Seite ein???????????????????????????????????????????
