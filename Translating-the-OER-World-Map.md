@@ -1,3 +1,5 @@
+is the landing page now integrated into Crowdin?
+
 # Translating the OER World Map
 
 There are different places where the translation has to be done
