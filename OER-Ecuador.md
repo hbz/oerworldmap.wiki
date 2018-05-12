@@ -9,7 +9,7 @@ Unassessed
 ## Universidad Regional Amazónica Ikiam
 Unassessed
 ## Escuela Politécnica Nacional
-f[Clavemat](http://comunidad.clavemat.org/blocks/simplebloque/repositorio/)
+[Clavemat](http://comunidad.clavemat.org/blocks/simplebloque/repositorio/)
 
 ## Escuela Superior Politécnica del Litoral
 Unassessed
