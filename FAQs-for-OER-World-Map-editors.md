@@ -6,7 +6,7 @@
 - [Should this service be put on the map?](#should-this-service-be-put-on-the-map)
 - [How to add locations?](#how-to-add-locations)
 - [How to add levels and subjects of education?](#how-to-add-levels-and-subjects-of-education)
-- [How to add policies?](#how-to-add-policies)
+- **NEW** [How to add policies to the OER Policy Registry?](#how-can-i-include-policies-to-the-OER-policy-registry)
 - [How can I include formatting to texts?](#how-can-i-include-formatting-to-texts)
 - [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
 - [How can I delete entries?](#how-can-i-delete-entries)
