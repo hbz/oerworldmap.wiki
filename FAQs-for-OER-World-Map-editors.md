@@ -6,6 +6,7 @@
 - [Should this service be put on the map?](#should-this-service-be-put-on-the-map)
 - [How to add locations?](#how-to-add-locations)
 - [How to add levels and subjects of education?](#how-to-add-levels-and-subjects-of-education)
+- [How to add policies?](#how-to-add-policies)
 - [How can I include formatting to texts?](#how-can-i-include-formatting-to-texts)
 - [How do I provide feedback to the developing team?](#how-do-i-provide-feedback-to-the-developing-team)
 - [How can I delete entries?](#how-can-i-delete-entries)
@@ -74,6 +75,10 @@ Nevertheless we found that in some exceptional cases it is necessary to add a lo
 
 ## How to add levels and subjects of education?
 We are using ISCED levels and ISCED based fields of education to describe services. We believe that this will make it much easier for users to find the contents they need. Nevertheless it has to be admitted, that ISCED is a science of its own. Deciding on the levels and especially on the subjects of education can be time-consuming, especially if you are recording a service, which provides resources from different educational fields. In this case it can be helpful to start with the top level of the hierarchy, leaving out level 2-4. [More information on ISCED can be found here](http://www.uis.unesco.org/Education/Pages/international-standard-classification-of-education.aspx). 
+
+## How can I include policies to the OER policy registry?
+
+Please check out the manual at: [OER Policy Registry @ OER World Map](https://oerworldmap.org/oerpolicies)
 
 ## How can I include formatting to texts?
 The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html tags or markdown syntax.
