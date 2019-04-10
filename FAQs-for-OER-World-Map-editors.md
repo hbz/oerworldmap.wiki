@@ -78,7 +78,7 @@ We are using ISCED levels and ISCED based fields of education to describe servic
 
 ## How can I include policies to the OER policy registry?
 
-Please check out the manual at: [OER Policy Registry @ OER World Map](https://oerworldmap.org/oerpolicies)
+Please check out the manual at: [OER Policy Registry @ OER World Map](https://docs.google.com/document/d/1QCM0Wo0hURm3wDTWOZxpKAiqC37qYiLrySLeq6u3nRw/edit#heading=h.8cpnwhj1rth7)
 
 ## How can I include formatting to texts?
 The "description" field for organisations, services and projects as well as the "teaser" and "body" field for stories can be formatted using common html tags or markdown syntax.
